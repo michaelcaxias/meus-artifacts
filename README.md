@@ -25,6 +25,15 @@ Cursor e outros clientes MCP (troque pelo caminho completo):
 Depois peça: "publica essa página no meus-artifacts". O preview abre em `http://localhost:8787`
 enquanto a IA estiver aberta. Para deixar sempre disponível, rode `python3 server.py`.
 
+## Skill e AGENTS.md
+
+Agentes que leem `AGENTS.md` ou `.agents/skills/` já encontram as instruções ao trabalhar nesta pasta
+(o Claude Code usa os links `CLAUDE.md` e `.claude/skills`). Para usar a skill em qualquer projeto:
+
+    mkdir -p ~/.agents/skills ~/.claude/skills
+    ln -s "$PWD/.agents/skills/meus-artifacts" ~/.agents/skills/
+    ln -s "$PWD/.agents/skills/meus-artifacts" ~/.claude/skills/   # Claude Code
+
 ## Sem MCP (script ou outra IA)
 
 Com `python3 server.py` rodando:
